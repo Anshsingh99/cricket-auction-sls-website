@@ -131,8 +131,16 @@ export function AuctionPage() {
               {/* Auction Stage */}
               <div className="bg-gradient-to-br from-black/60 to-blue-900/60 rounded-2xl p-8 shadow-2xl border border-blue-500 aspect-square flex items-center justify-center">
                 {state.currentPlayer ? (
-                  <div className="flex flex-col items-center gap-8 animate-pulse">
-                    <div className="ring-4 ring-yellow-400/40 rounded-xl p-4">
+                  <div
+                    className={`flex flex-col items-center gap-8 ${
+                      isAnimating ? "animate-pulse" : ""
+                    }`}
+                  >
+                    <div
+                      className={`rounded-xl p-4 ${
+                        isAnimating ? "ring-4 ring-yellow-400/40" : ""
+                      }`}
+                    >
                       <PlayerCard player={state.currentPlayer} />
                     </div>
                     <BiddingControls />

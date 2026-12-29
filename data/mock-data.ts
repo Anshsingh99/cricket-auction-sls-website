@@ -26,18 +26,18 @@ export const initialPlayers: Player[] = [
   { id: '23', name: 'Ancel', type: 'Batter', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '24', name: 'Jatin Trivedi', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '25', name: 'Sunny', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
-  { id: '26', name: 'Raju', type: 'Batter', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
+  { id: '26', name: 'Raju', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '27', name: 'Aryan', type: 'Batter', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '28', name: 'Bavish', type: 'Batter', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '29', name: 'Frank', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '30', name: 'Dev', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
-  { id: '31', name: 'Ashish', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
+  { id: '31', name: 'Ashish', type: 'Bowler', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '32', name: 'Vignesh', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '33', name: 'Mahesh', type: 'Batter', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '34', name: 'Sanket', type: 'Batter', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '35', name: 'Tamish', type: 'Batter', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '36', name: 'Nikhil Satra', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
-  { id: '37', name: 'Nitish Sharma', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
+  { id: '37', name: 'Nitish Sharma', type: 'Batter', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '38', name: 'Aman', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '39', name: 'Ronak', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '40', name: 'Akkshit', type: 'Batter', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
@@ -47,8 +47,6 @@ export const initialPlayers: Player[] = [
   { id: '44', name: 'Kaif', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
   { id: '45', name: 'Vedant', type: 'All-rounder', basePrice: 20, currentBid: 20, image: 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png', status: 'available' },
 ];
-
-
 
 
 export const initialTeams: Team[] = [
